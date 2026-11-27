@@ -1,0 +1,12 @@
+{
+  "name": "植物病虫害诊断专家系统",
+  "short_name": "植物诊断专家",
+  "description": "病虫害 / 营养缺乏鉴别诊断 · 物理 / 生物 / 农药三级防治",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1a0d",
+  "theme_color": "#a3e635",
+  "lang": "zh-CN",
+  "icons": []
+}
